@@ -435,6 +435,64 @@ Artifacts: `de_investment_memo.md` and `de_decision_matrix.xlsx` (sheets: Cover 
 - **Honest framing:** a two-SKU MOQ launch loses **€6,275–9,875 in year 1**; approve as validation spend against a €25–30k downside on the full plan, not as a P&L.
 - Figures labelled [E] estimate, [M] measured, [C] unresolved conflict; workbook holds static values and reads correctly anywhere.
 
+### 5.6 Growth, exit, creative & 90-day launch execution (Tasks 19–21)
+
+**Task 19 — Year 2–3 growth & exit plan** (`de_growth_exit_plan.md`, 2,514 words):
+- **Y2 (M13–24):** €200k net revenue, 25.9% contribution, €22k EBITDA. D and C extend into variant families (8-bar, 12-bar, dual arm) under an admission rule of ≥25% CM, 200 MOQ, ≤€1.5k testing, no new regulatory regime. Kaufland to 100 orders/month; Otto kept only if it clears 150 orders/month; AT/NL added.
+- **Y3 (M25–36):** €480k net revenue, 27.9% contribution, €62k EBITDA, SDE €100k. Pan-EU sequenced AT/NL M22 → FR M26 → IT/ES M30, with VAT registration, filings, EPR (Citeo/Triman, CONAI, Ecoembes, Afvalfonds), localised GPSR and €6–10k setup; compliance budgeted M20 for M22 launch.
+- **Exit:** 2.5–4.0× SDE gives EV €250–400k, plus stock at cost and net of facility debt → **€280–430k proceeds (~15–25× on the €15k)**. Buyer set is owner-operators/small strategics; pre-sale GM hire is value-destructive (costs €27k EBITDA, multiple stays SDE-based); KANTRO is an M24 decision.
+
+**Task 20 — German A+ content & creative copy for D and C** (`de_creative_copy_d_c.md`, ~2,650 words): per product 7 image briefs (Hauptbild → GPSR-Etikett incl. 2000px specs, prop-logo taping, no-tool main image), 5 A+ modules (brand story, 3 Merkmale, comparison + FAQ), 3 video scripts 15–25s with shot/O-Ton/EN translation, 5 Sponsored-Brands headlines all ≤49 characters, compliance blocks. **80% rule applied both directions:** D measured 10/15/22.5 kg → printed 8/12/18 kg; C claims 10 kg so sample must hold 12.5 kg for 24h (gating condition). Flags C re-scope (32"/2–9 kg, €29.90–32.90 → 34"/10 kg, €54.90) as blocking for image 4/A+ M5 and requires withdrawing old 32" packaging; D moved €24.90 → €27.90. Comparison modules compare only own variants; FAQ leads with "why 18 kg when 22.5 was measured?". Open items: "pro Leiste" vs "je Seite" unit on current carton; N42 material certificate before magnet grade appears in an image.
+
+**Task 21 — 90-day launch execution plan for D and C** (`de_90_day_launch_plan.md`, 1,495 words): W1–W13 table with owner/tasks/dependency/gate/spend. Hard stops: **Gate 1 (W7–8): signed PI at D ≤€3.80 / C ≤€12.50; Gate 2 (W13): 25+ reviews at ≥4.3★.** Critical path Handelsregister → Gewerbe → Steuernummer/USt-IdNr. → marketplace verification, with 4 RFQs and Amazon account opened W2–3. Deferring BG-01 removes the 45–55 day UV test; D+C run ~7-week test path, Tier B only (€2,580–4,960), N42 reference bar from Hangzhou SDM and named spring maker/datasheet/5,000-cycle sag as evidence gates. C's 1,000-unit price is W7 negotiation anchor (18.6% CM at 500 vs 21.2% at 1,000); if it fails, launch single-SKU on D. Cash: setup €11,000 itemised, inventory+landing ~€8,100, peak need **€18,500–19,500**, facility draws €4,000–5,000 and clears on M+1 disbursement.
+
+### 5.7 German FAQ, Produktdetails answers & objection handling (Task 22)
+
+Artifact: `de_faq_objections_d_c.md` (~11.7k chars, ~1,600 words). Per product (D and C): 10 German FAQs covering load, fit, installation, compatibility, care, safety, warranty and returns; 8 one-line Produktdetails answers; 5 objection responses written for public review/Q&A reply (formal Sie, solution in first two sentences, no blame, no public discussion of safety incidents); compliance guardrails.
+
+- **D load wording standardised to "pro Leiste" (8/12/18 kg):** the current carton says "je Seite" — same numbers, different unit; mismatch is the cheapest UWG target in the set (flagged blocking).
+- **22.5 kg objection** answered with the 80% rule in plain language, not "we measured higher, trust us".
+- **C 49-inch objection:** clear no, argued from weight and VESA rather than diagonal; weigh the customer's own monitor before answering in a live thread.
+- **Warranty wording deliberately weak:** "24 Monate gesetzliche Gewährleistung", no advertised Garantie (a voluntary guarantee triggers §479 BGB disclosure duties not yet drafted) — marked [PRÜFEN].
+- **Returns** mention Wertersatz for drilled holes; the SOP rule that "montiert = kein Umtausch" is a competition violation, so the copy cannot say it.
+- **Six blocking items:** 45 vs 46 cm (drawing says 457 mm vs task 46 cm), set weight 1.35 kg vs 0.8 kg in spec workbook, pro Leiste vs je Seite, N42 certificate, load/sag test protocols, and C re-scope residue (old 32"/9 kg cartons and manuals must come out of circulation before these answers go live).
+
+### 5.8 Amazon.de PPC campaign structure & keyword plan for D and C (Task 23)
+
+Artifact: `de_ppc_plan_d_c.md` (~1,530 words; 25 exact / 15 phrase / 10 broad / 30 negatives per SKU).
+
+- **Campaign structure (4 types per SKU, 6 ad groups):** Auto discovery (tapers from 100% of week-1 non-brand spend to ~10% by week 6), Exact, Phrase, Product/ASIN targeting split into attack (named competitor ASINs) and defence (own ASINs, low bid), with mutual negatives to prevent cannibalisation.
+- **Starting bids (€):** D 0.62 exact / 0.48 phrase / 0.34 broad / 0.42 auto; C 0.68 / 0.52 / 0.38 / 0.45.
+- **ACOS glide path:** D 65% → 28–30%, crossing break-even in **week 6**; C 90% → 34%, explicitly **not reaching break-even by week 8** (anchored to day-90 gate "ACOS trending under 60%").
+- **Rules:** raise/pause/negate/promote/demote thresholds, twice-weekly search-term-report cadence, hard stops tied to memo's 70% delist trigger, dayparting windows.
+- **Task 4 keyword transfer:** WS-02 — 5 transfer / 6 demote / 4 exclude; OF-02 — 5 transfer / 5 demote / 5 exclude (each with reason).
+- **D adhesive terms are negatives, not targets:** "magnetleiste selbstklebend", "selbstklebende magnetleiste", "metallleiste selbstklebend", "magnetstreifen wand" (~50K annual searches) excluded — the product is screwed, not adhesive.
+- **C cannot be made profitable on paper at €54.90:** break-even CPC ~€0.55 vs niche clearing at €0.85–1.20; bids deliberately under-bid the market. **CM basis conflict surfaced:** 28.8/32.6% (D) and 18.6/21.2% (C) from Task 18 govern the plan; the memo's 40.3%/32.2% is labelled [C] — a ~11–13 point ACOS headroom gap to resolve before the first bid. All bids/budgets/caps/CVR assumptions are [EST]; day-14 recalibration is the first real milestone.
+
+### 5.9 Supplier due diligence & onboarding for D and C (Task 24)
+
+Artifact: `de_supplier_due_diligence_d_c.md` (1,199 words, six sections).
+
+- **Supplier read:** Xiamen Kings 2.75 (D primary; €0.28/bar — verify magnet grade/quality), Xiamen U Polemag 3.55 (D fallback), Ningbo Master Electric 3.70 (C primary; listed as supplier rather than factory — verify), Renqiu Micron 3.50 (C backup; 32" listing, MOQ 1).
+- **Document matrix with verification tests:** business licence = Alibaba account = bank beneficiary; ISO 9001 confirmed on cert body register; insurance limit + EU territorial scope; REACH report dated <24 months. D-critical: N42 certificate, pull-force report. C-critical: gas-spring datasheet, cycle/sag reports.
+- **8 verification steps (desk → live → physical):** Alibaba profile, scripted recorded video call, dated factory footage/presence token, third-party audit, reference customers, sample order, Trade Assurance.
+- **Red flags:** automatic stops — bank beneficiary mismatch, Trade Assurance refusal, unnamed gas spring; investigate-first — €0.28/bar anomaly, supplier-not-factory listing, 32" listing/MOQ 1.
+- **Budget [EST]:** D samples €385 → ≈€430 all-in; C samples €276 → ≈€310; samples ≈€740; programme ≈€1,750 (range €1,600–2,200) including optional lab screen, one audit, two PSI at ~€300/PO.
+- **Onboarding W1–W8** with exit gate per week ending at PO release + PSI booking; 8-weight scorecard plus four hard gates that override the score. Insurance treated as likely gap with contractual-indemnity fallback.
+
+### 5.10 Packaging inserts, quick-start cards & review-request copy (Task 25)
+
+Artifact: `de_packaging_inserts_d_c.md` (1,090 prose words; German copy + English printer notes).
+
+- **Karte D (A6 double-sided):** front thank-you + brand line, scope of delivery (2×20 / 2×30 / 1×46 cm, 4.0×30 mm screws + plugs); back four mounting steps, load table 8/12/18 kg per bar vs 10/15/22.5 kg measured, magnet warning (15 cm from pacemakers/defibrillators, cards/data media, children), care, Gewährleistung, contact, QR placeholder.
+- **Karte C (A6 double-sided):** four steps from clamp/grommet (10–90 mm / 10–50 mm) through arm fitting, VESA 75/100 with two-person lift, tension adjustment; gas-spring and pinch warnings, 34" and 10 kg simultaneously, glass/<10 mm exclusion, care, contact, QR.
+- **Review-request wording:** allowed German text without incentive or gating, with opt-out link, plus nine no-gos. **Critical channel rule:** review requests inside Amazon-shipped inserts are not allowed — only Amazon's "Request a Review" / permitted buyer messaging; the insert text applies to own shop, OTTO and Kaufland.
+- **Disposal/recycling table:** PAP 20/22, LDPE 4, EPP → PP 5; GPSR label reminder (manufacturer = EU authorised rep for own brand, one block, 10-year retention).
+- **Print specs:** A6 + 3 mm bleed, 350 gsm matt, 4/4, no lamination over QR, minimum font sizes for warnings, QR proof check, loose cards not shrink-wrapped.
+- **Three [PRÜFEN] print blockers:** "pro Leiste" vs carton artwork still saying "je Seite"; Gewährleistung/Garantie line without documented extension; drilling diagram must come from approved drawing.
+
+**Task 26 — HALTWERK brand story** (`de_brand_story_haltwerk.md`, 1,780 bytes): 147-word German brand story, 5 brand values (Funktion vor Effekt; nachvollziehbare Maße; Werkstattnähe; reparieren statt ersetzen; klare Sprache) and 3 taglines — no superlatives, no competitor names, no invented certificates.
+
 ---
 
 ## 6. German compliance & tax playbook (2026)
