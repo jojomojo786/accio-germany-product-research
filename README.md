@@ -4,6 +4,8 @@ Research project answering: **how can we make money selling products in Germany,
 
 Built with **Accio Work (Claude Opus 5.5)** across **26 tasks** plus independent live verification and fact-checking. Everything is stored locally and catalogued in a SQLite database.
 
+**🌐 Visual website:** https://jojomojo786.github.io/accio-germany-product-research/ — interactive charts, product scorecard, pricing checks, finance, compliance, roadmap, evidence gallery and searchable files.
+
 ## Quick start
 
 - **Read the synthesis:** [`research/germany-seller-research-report.md`](research/germany-seller-research-report.md)
