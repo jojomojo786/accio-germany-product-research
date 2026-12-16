@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Germany Product Research — How to make money selling products in Germany</title>
+<meta name="description" content="Visual research dashboard: 26 Accio tasks, verified Amazon.de data, product sourcing, unit economics, compliance and 90-day launch plan for selling products in Germany.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top"><span class="brand-mark">H</span> <span>HALTWERK <em>Research</em></span></a>
+    <div class="nav-links">
+      <a href="#decision">Decision</a>
+      <a href="#portfolio">Products</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#market">Market</a>
+      <a href="#finance">Finance</a>
+      <a href="#compliance">Compliance</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#screenshots">Evidence</a>
+      <a href="#files">Files</a>
+    </div>
+    <a class="nav-cta" href="https://github.com/jojomojo786/accio-germany-product-research" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span> 26 Accio tasks · 49 artifacts · 32 evidence screenshots</div>
+      <h1>How to make money selling products <span class="grad">in Germany</span></h1>
+      <p class="lede">A visual research dashboard built from 26 AI-agent tasks, live Amazon.de verification, 50 supplier records, financial stress tests and German legal analysis — ending in one clear investment decision.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#decision">See the final decision</a>
+        <a class="btn btn-ghost" href="#screenshots">Browse evidence →</a>
+      </div>
+      <p class="hero-note">Prepared 16 December 2026 · estimates are labelled · sources &amp; files included</p>
+    </div>
+    <div class="hero-panel">
+      <div class="hero-badge">FINAL CALL</div>
+      <div class="hero-verdict">CONDITIONAL<br><span>GO</span></div>
+      <p>Two SKUs, MOQ only — D <strong>5-bar magnetic tool set</strong> + C <strong>34″/10 kg monitor arm</strong></p>
+      <div class="hero-mini">
+        <div><b>€15k</b><span>equity</span></div>
+        <div><b>€10–15k</b><span>facility</span></div>
+        <div><b>€450</b><span>max overhead/mo</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="stats-strip" id="stats-strip"></div>
+</header>
+
+<main>
+<section class="section" id="decision">
+  <div class="section-head">
+    <div class="kicker">01 · The final call</div>
+    <h2>Investment-committee recommendation</h2>
+    <p class="section-sub">Synthesised in Task 17 from all 18 prior tasks. Fund only what survives pricing, margin, moat and cash scrutiny.</p>
+  </div>
+  <div class="verdict-banner">
+    <div class="verdict-left"><span class="pill pill-green">CONDITIONAL GO</span><h3 id="verdict-title"></h3><p id="verdict-sub"></p></div>
+    <div class="verdict-right"><span>Kill / do not launch</span><div id="killed-chips" class="chips"></div></div>
+  </div>
+  <div class="grid-2" id="decision-skus"></div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title"><span class="ico">✓</span> Five binary GO conditions</h3>
+      <ol class="conditions" id="conditions"></ol>
+    </div>
+    <div class="card card-warn">
+      <h3 class="card-title"><span class="ico">!</span> Unresolved conflicts to clear first</h3>
+      <div id="conflicts"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="portfolio">
+  <div class="section-head">
+    <div class="kicker">02 · Product scorecard</div>
+    <h2>10 products, scored and ranked</h2>
+    <p class="section-sub">Original 5 SKUs from the niche screen + 5 alternative categories sourced live to replace the ones that failed validation. Click a filter to explore.</p>
+  </div>
+  <div class="filter-row" id="portfolio-filters"></div>
+  <div class="portfolio-grid" id="portfolio-grid"></div>
+  <div class="legend-row">
+    <span><i class="dot dot-green"></i> GO / Conditional GO</span>
+    <span><i class="dot dot-amber"></i> Conditional / Thin</span>
+    <span><i class="dot dot-red"></i> No-go / Kill</span>
+    <span class="muted">Scores are Task 10/13 rubric scores out of 5 · CM = contribution margin of net revenue (fully loaded where noted)</span>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="section-head">
+    <div class="kicker">03 · Pricing reality check</div>
+    <h2>Our planned price vs the live Amazon.de market</h2>
+    <p class="section-sub">Live search results and competitor captures (Task 4) showed three of the original five prices were indefensible. The bar shows the observed competitor range, the dot is the average, the diamond is our planned price.</p>
+  </div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title">Observed price band vs planned retail (€)</h3>
+      <div id="price-chart" class="chart"></div>
+      <div class="chart-legend"><span><i class="swatch swatch-band"></i> Observed range</span><span><i class="swatch swatch-avg"></i> Average</span><span><i class="swatch swatch-plan"></i> Planned price</span></div>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Price corrections that changed the plan</h3>
+      <div id="corrected-prices" class="price-list"></div>
+    </div>
+  </div>
+  <div class="card card-chart-wide">
+    <div class="card-head-row">
+      <h3 class="card-title">Live Amazon.de rating check — top 12 organic results per niche</h3>
+      <span class="pill pill-red">0 of 14 medians below 4.2★</span>
+    </div>
+    <div id="ratings-chart" class="ratings-chart"></div>
+    <p class="chart-note">The original brief assumed top sellers average under 4.2★. Live data (16 Dec 2026) shows the opposite: every query has a median of 4.4–4.7★. Only draught-proofing (4/12 results below 4.2) comes close — and it is low-price and commoditised.</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="market">
+  <div class="section-head">
+    <div class="kicker">04 · Market &amp; channels</div>
+    <h2>Germany is a marketplace market — and it is still growing</h2>
+    <p class="section-sub">Verified market data and platform economics used in the plan.</p>
+  </div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title">Monthly visits (Aug 2026, millions)</h3>
+      <div id="visits-chart" class="chart"></div>
+      <div class="chart-legend"><span class="muted">Amazon.de 423.4m · Otto 56.4m · Kaufland 31.9m</span></div>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Platform comparison</h3>
+      <div id="channel-cards" class="channel-list"></div>
+    </div>
+  </div>
+  <div class="grid-3" id="market-facts"></div>
+</section>
+
+<section class="section" id="finance">
+  <div class="section-head">
+    <div class="kicker">05 · Unit economics &amp; finance</div>
+    <h2>What the numbers really say</h2>
+    <p class="section-sub">After the price corrections and full-cost supplier validation, the margin story is much thinner than the original plan — and the capital requirement is contested.</p>
+  </div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title">Fully-loaded contribution margin — D &amp; C</h3>
+      <div id="dc-chart" class="chart"></div>
+      <div class="chart-legend"><span><i class="swatch swatch-band"></i> 500 units</span><span><i class="swatch swatch-plan"></i> 1,000 units</span><span><i class="swatch swatch-line"></i> 20% floor</span></div>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Year-1 scenarios (Task 6 base model, €)</h3>
+      <div class="table-wrap"><table class="table" id="scenario-table"></table></div>
+      <p class="chart-note">Tax at 29.8% (KSt 15% + Soli 0.825% + GewSt 14% at 400% Hebesatz). Pre-Task-4 prices overstate year-1 contribution by ~€23,300.</p>
+    </div>
+  </div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title">Sensitivity — single-factor shocks on year 1</h3>
+      <div id="sensitivity" class="sens-list"></div>
+    </div>
+    <div class="card card-warn">
+      <h3 class="card-title"><span class="ico">!</span> Capital conflict — €15k vs ~€50k</h3>
+      <div id="capital-conflict" class="capital-grid"></div>
+    </div>
+  </div>
+  <div class="card growth-card">
+    <h3 class="card-title">Growth &amp; exit path (Task 19)</h3>
+    <div id="growth-card" class="growth-grid"></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="compliance">
+  <div class="section-head">
+    <div class="kicker">06 · Compliance, testing &amp; legal</div>
+    <h2>The real gate is compliance, not competition</h2>
+    <p class="section-sub">A German UG, LUCID, GPSR and a lean test plan get you legal for roughly €1,650–2,550 one-off plus €700–1,450/year — before bookkeeping.</p>
+  </div>
+  <div class="compliance-grid" id="compliance-grid"></div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title">Testing budget tiers (est., €)</h3>
+      <div id="testing-chart" class="chart"></div>
+      <div class="chart-legend"><span class="muted">Tier B is recommended: every test that protects a person. D+C only: €2,580–4,960.</span></div>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Testing priority order (lead-time driven)</h3>
+      <div class="priority-list">
+        <div class="priority"><span class="prio-num">1</span><div><b>BG-01 planter</b><span>1,000 h xenon-arc UV test takes 45–55 days — book in week 0 or delay launch.</span></div></div>
+        <div class="priority"><span class="prio-num">2</span><div><b>OF-02 monitor arm</b><span>If the supplier cannot name the gas-spring maker + datasheet, drop the SKU.</span></div></div>
+        <div class="priority"><span class="prio-num">3</span><div><b>WS-01 pegboard</b><span>Salt spray, cross-hatch adhesion, hook load test.</span></div></div>
+        <div class="priority"><span class="prio-num">4</span><div><b>OF-01 laptop stand</b><span>Hinge cycle + wobble at maximum height.</span></div></div>
+        <div class="priority"><span class="prio-num">5</span><div><b>WS-02 magnetic bars</b><span>Pull force per bar, N42 certificate.</span></div></div>
+      </div>
+      <div class="callout-mini"><b>RoHS is out of scope.</b> These are not electrical products. What buyers mean is heavy-metal screening of coatings — that is <b>REACH Annex XVII</b>, labelled “RoHS-style” on procurement forms.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="roadmap">
+  <div class="section-head">
+    <div class="kicker">07 · 90-day launch roadmap</div>
+    <h2>From zero to first shipment in 13 weeks</h2>
+    <p class="section-sub">Task 21 week-by-week plan for D and C. Two hard stops: Gate 1 (signed PI at target price) and Gate 2 (25+ reviews at ≥4.3★).</p>
+  </div>
+  <div class="roadmap" id="roadmap"></div>
+</section>
+
+<section class="section section-alt" id="screenshots">
+  <div class="section-head">
+    <div class="kicker">08 · Evidence gallery</div>
+    <h2>Screenshots from Accio &amp; Amazon.de</h2>
+    <p class="section-sub">Every claim in the report is backed by a captured screenshot: Accio task outputs, Amazon.de search pages and pricing checks. Click any image to enlarge.</p>
+  </div>
+  <div class="filter-row" id="gallery-filters"></div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="section" id="files">
+  <div class="section-head">
+    <div class="kicker">09 · Deliverables &amp; sources</div>
+    <h2>All files, searchable</h2>
+    <p class="section-sub">49 artifacts: playbooks, spreadsheets, RFQs, legal templates, the SQLite database and the official Amazon FBA rate card. Click any file to open or download it from the repository.</p>
+  </div>
+  <div class="files-toolbar">
+    <input type="search" id="file-search" placeholder="Search files — e.g. “GSPR”, “PPC”, “landed”, “Otto”, “legal”…" aria-label="Search files">
+    <span id="file-count" class="muted"></span>
+  </div>
+  <div id="files-list" class="files-list"></div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="brand"><span class="brand-mark">H</span> <span>HALTWERK <em>Research</em></span></div>
+      <p class="muted">Built from the <a href="https://github.com/jojomojo786/accio-germany-product-research" target="_blank" rel="noopener">accio-germany-product-research</a> repository · 26 Accio tasks (Claude Opus 5.5) · 16 Dec 2026.</p>
+    </div>
+    <div class="footer-links">
+      <a href="research/germany-seller-research-report.md">Full synthesis report</a>
+      <a href="accio-deliverables/de_investment_memo.md">Investment memo</a>
+      <a href="data/germany_research.db">SQLite database</a>
+      <a href="MANIFEST.md">File manifest</a>
+    </div>
+  </div>
+  <p class="disclaimer">All financial figures are model estimates, not quotes. Legal documents are drafts requiring German lawyer/Steuerberater review. Supplier prices and ratings are live Alibaba listings captured 16 Dec 2026 — verify before ordering.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">‹</button>
+  <figure class="lightbox-figure">
+    <img id="lightbox-img" alt="">
+    <figcaption><strong id="lightbox-title"></strong><span id="lightbox-desc"></span><a id="lightbox-url" href="#" target="_blank" rel="noopener"></a></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">›</button>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
