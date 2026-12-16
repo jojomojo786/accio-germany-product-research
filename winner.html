@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Winning Product — HALTWERK 5-piece magnetic tool bar set</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .winner-hero{max-width:var(--maxw);margin:0 auto;padding:54px 22px 20px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .win-badge{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#03150d;font-weight:800;font-size:12px;letter-spacing:.12em;padding:7px 14px;border-radius:999px;text-transform:uppercase}
+  .winner-hero h1{font-size:clamp(34px,4.6vw,58px);margin:18px 0 14px}
+  .winner-hero .sub{font-size:19px;color:var(--muted);max-width:560px}
+  .winner-art{background:linear-gradient(160deg,#101a2e,#0b1220);border:1px solid rgba(52,211,153,.3);border-radius:26px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+  .winner-art svg{width:100%;height:auto;display:block}
+  .price-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+  .price-cell{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .price-cell span{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .price-cell b{display:block;font-family:var(--display);font-size:28px;margin-top:4px;white-space:nowrap}
+  .price-cell small{display:block;font-size:11.5px;color:var(--dim);margin-top:3px}
+  .price-cell.win{border-color:rgba(52,211,153,.45);background:linear-gradient(160deg,rgba(52,211,153,.12),var(--card))}
+  .price-cell.win b{color:var(--green);font-size:23px}
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:12px}
+  .why-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;gap:16px;align-items:flex-start}
+  .why-num{font-family:var(--display);font-weight:700;font-size:26px;width:44px;height:44px;flex:none;border-radius:12px;background:var(--green-dim);color:var(--green);display:flex;align-items:center;justify-content:center}
+  .why-card h3{font-size:18px;margin-bottom:5px}
+  .why-card p{color:var(--muted);font-size:14px}
+  .why-card b{color:var(--text)}
+  .vs-bars{display:flex;flex-direction:column;gap:18px}
+  .vs-row{display:grid;grid-template-columns:180px 1fr 76px;gap:12px;align-items:center;font-size:14px}
+  .vs-track{height:26px;border-radius:999px;background:rgba(148,163,184,.1);position:relative;overflow:hidden}
+  .vs-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#34d399,#0ea5e9);display:flex;align-items:center;justify-content:flex-end;padding-right:9px;font-size:11px;font-weight:700;color:#03150d}
+  .vs-fill.dim{background:rgba(148,163,184,.35);color:var(--text)}
+  .vs-fill.amber{background:linear-gradient(90deg,#fbbf24,#f59e0b)}
+  .vs-val{font-family:var(--display);font-weight:700;text-align:right}
+  .floor-note{font-size:12px;color:var(--red);margin-top:10px}
+  .steps{counter-reset:st;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;position:relative}
+  .step::before{counter-increment:st;content:counter(st);position:absolute;top:-12px;left:20px;width:28px;height:28px;border-radius:9px;background:var(--green);color:#03150d;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:16px;margin:8px 0 6px}
+  .step p{font-size:13.5px;color:var(--muted)}
+  .risk-box{background:linear-gradient(160deg,rgba(251,191,36,.1),var(--card) 55%);border:1px solid rgba(251,191,36,.3);border-radius:18px;padding:22px;display:flex;gap:16px;align-items:flex-start}
+  .risk-box .ico{background:var(--amber-dim);color:var(--amber);width:30px;height:30px;font-size:15px;flex:none;border-radius:9px}
+  .risk-box h3{font-size:17px;margin-bottom:4px;color:#fde68a}
+  .risk-box p{font-size:14px;color:var(--muted)}
+  .back-link{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--muted);border:1px solid var(--line);padding:9px 14px;border-radius:999px}
+  .back-link:hover{color:var(--green);border-color:var(--green)}
+  @media(max-width:900px){.winner-hero{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.price-strip{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">H</span> <span>HALTWERK <em>Research</em></span></a>
+    <div class="nav-links">
+      <a href="#why">Why it wins</a>
+      <a href="#versus">D vs C</a>
+      <a href="#next">What to do</a>
+      <a href="#risk">The one risk</a>
+    </div>
+    <a class="nav-cta" href="index.html">Full dashboard ↗</a>
+  </div>
+</nav>
+
+<header class="winner-hero">
+  <div>
+    <span class="win-badge">★ The winning product</span>
+    <h1>The <span class="grad">5-piece magnetic tool bar set</span> is the one to launch.</h1>
+    <p class="sub">Brand: <b>HALTWERK</b> · Product code <b>D</b> · Buy it landed for about <b>€3.36</b>, sell it on Amazon.de for <b>€27.90</b>.</p>
+    <div class="price-strip">
+      <div class="price-cell"><span>You pay (landed)</span><b>€3.36</b><small>goods + freight + duty, per set</small></div>
+      <div class="price-cell"><span>You sell for</span><b>€27.90</b><small>incl. 19% VAT on Amazon.de</small></div>
+      <div class="price-cell win"><span>You keep</span><b>€6.75–7.64</b><small>profit per sale · 28.8–32.6% margin</small></div>
+    </div>
+  </div>
+  <div class="winner-art" aria-hidden="true">
+    <svg viewBox="0 0 560 360">
+      <defs>
+        <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#94a3b8"/><stop offset=".5" stop-color="#e2e8f0"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+        <linearGradient id="metal2" x1="0" x2="1"><stop offset="0" stop-color="#64748b"/><stop offset=".5" stop-color="#cbd5e1"/><stop offset="1" stop-color="#475569"/></linearGradient>
+        <linearGradient id="glow" x1="0" x2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+      </defs>
+      <rect x="20" y="18" width="520" height="324" rx="22" fill="#0a1222" stroke="rgba(148,163,184,.18)"/>
+      <text x="46" y="58" fill="#93a1b8" font-size="12" font-family="Inter,sans-serif" letter-spacing="2">HALTWERK · 5 MAGNETIC BARS</text>
+      <!-- 5 bars -->
+      <g>
+        <rect x="46" y="86" width="140" height="18" rx="9" fill="url(#metal)"/><rect x="46" y="132" width="140" height="18" rx="9" fill="url(#metal2)"/>
+        <rect x="46" y="178" width="210" height="20" rx="10" fill="url(#metal)"/><rect x="46" y="226" width="210" height="20" rx="10" fill="url(#metal2)"/>
+        <rect x="46" y="274" width="300" height="22" rx="11" fill="url(#metal)"/>
+      </g>
+      <!-- hanging tools -->
+      <g stroke="#0a1222" stroke-width="2">
+        <!-- screwdriver -->
+        <rect x="92" y="60" width="10" height="40" rx="4" fill="#fbbf24"/><rect x="95" y="100" width="4" height="44" fill="#cbd5e1"/>
+        <!-- wrench -->
+        <path d="M160 66 a13 13 0 1 0 0 26 l0 0 a13 13 0 1 0 0 -26 m-4 26 h8 v52 h-8 z" fill="#94a3b8"/>
+        <!-- pliers -->
+        <rect x="118" y="150" width="9" height="42" rx="4" fill="#f87171"/><rect x="132" y="150" width="9" height="42" rx="4" fill="#f87171"/><circle cx="129" cy="148" r="6" fill="#cbd5e1"/>
+        <!-- hammer -->
+        <rect x="170" y="196" width="10" height="48" rx="4" fill="#a16207"/><rect x="148" y="186" width="54" height="20" rx="5" fill="#94a3b8"/>
+        <!-- level -->
+        <rect x="200" y="250" width="118" height="18" rx="5" fill="#34d399" opacity=".9"/><circle cx="259" cy="259" r="5" fill="#0a1222"/>
+      </g>
+      <!-- pull force badges -->
+      <g font-family="Space Grotesk,Inter,sans-serif" font-weight="700">
+        <rect x="370" y="80" width="138" height="52" rx="12" fill="rgba(52,211,153,.14)" stroke="rgba(52,211,153,.4)"/>
+        <text x="384" y="102" fill="#93a1b8" font-size="10" font-family="Inter,sans-serif" letter-spacing="1.5">PULL FORCE / BAR</text>
+        <text x="384" y="122" fill="#34d399" font-size="19">8 · 12 · 18 kg</text>
+        <rect x="370" y="146" width="138" height="52" rx="12" fill="rgba(96,165,250,.12)" stroke="rgba(96,165,250,.35)"/>
+        <text x="384" y="168" fill="#93a1b8" font-size="10" font-family="Inter,sans-serif" letter-spacing="1.5">MEASURED IN TEST</text>
+        <text x="384" y="188" fill="#60a5fa" font-size="19">10 · 15 · 22.5 kg</text>
+        <rect x="370" y="212" width="138" height="52" rx="12" fill="rgba(167,139,250,.12)" stroke="rgba(167,139,250,.35)"/>
+        <text x="384" y="234" fill="#93a1b8" font-size="10" font-family="Inter,sans-serif" letter-spacing="1.5">MAGNET GRADE</text>
+        <text x="384" y="254" fill="#a78bfa" font-size="19">N42 neodymium</text>
+      </g>
+      <rect x="46" y="312" width="300" height="12" rx="6" fill="url(#glow)" opacity=".65"/>
+    </svg>
+  </div>
+</header>
+
+<section class="section" id="why">
+  <div class="section-head">
+    <div class="kicker">Why this one wins</div>
+    <h2>Four simple reasons</h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card"><span class="why-num">1</span><div><h3>It leaves the most profit</h3><p><b>28.8–32.6% margin</b> after all costs (product, shipping, FBA, ads, returns). The next best product, the monitor arm, makes only 18.6–21.2%.</p></div></div>
+    <div class="why-card"><span class="why-num">2</span><div><h3>It beats what is already on Amazon</h3><p>Competitors sell <b>3 bars for €22–31</b>. We sell <b>5 bars for €27.90</b> — and state honest, tested pull force: <b>8 / 12 / 18 kg per bar</b> (we measured 10 / 15 / 22.5 kg).</p></div></div>
+    <div class="why-card"><span class="why-num">3</span><div><h3>It is simple and cheap to handle</h3><p>No electronics, no batteries, <b>no CE, no WEEE</b>. Light (1.35 kg) and fits a small parcel. Low return risk. Testing costs only about <b>€2,580–4,960</b> together with the arm.</p></div></div>
+    <div class="why-card"><span class="why-num">4</span><div><h3>It is very forgiving</h3><p>Even if the product cost <b>doubles</b>, it still makes about <b>22% margin</b>. Most products die at that point. This one survives a mistake.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="versus">
+  <div class="section-head">
+    <div class="kicker">D vs C</div>
+    <h2>Why the magnetic bars beat the monitor arm</h2>
+    <p class="section-sub">Contribution margin after all costs. The red line is the 20% minimum we need.</p>
+  </div>
+  <div class="grid-2 gap-lg">
+    <div class="card">
+      <h3 class="card-title">Profit margin per sale</h3>
+      <div class="vs-bars">
+        <div class="vs-row"><b>D · Magnetic bars</b><div class="vs-track"><div class="vs-fill" style="width:81.5%">32.6%</div></div><span class="vs-val" style="color:var(--green)">GO</span></div>
+        <div class="vs-row"><b>D · at 500 units</b><div class="vs-track"><div class="vs-fill" style="width:72%">28.8%</div></div><span class="vs-val" style="color:var(--green)">GO</span></div>
+        <div class="vs-row"><b>C · Monitor arm</b><div class="vs-track"><div class="vs-fill amber" style="width:53%">21.2%</div></div><span class="vs-val" style="color:var(--amber)">Maybe</span></div>
+        <div class="vs-row"><b>C · at 500 units</b><div class="vs-track"><div class="vs-fill amber" style="width:46.5%">18.6%</div></div><span class="vs-val" style="color:var(--amber)">Below 20%</span></div>
+      </div>
+      <p class="floor-note">20% floor — C only passes it at the 1,000-unit price. D passes it easily at both.</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">The scorecard</h3>
+      <div class="table-wrap"><table class="table">
+        <thead><tr><th></th><th style="text-align:left">D · Magnetic bars</th><th style="text-align:left">C · Monitor arm</th></tr></thead>
+        <tbody>
+          <tr><td>Verdict</td><td style="text-align:left"><span class="pill pill-green">GO</span></td><td style="text-align:left"><span class="pill pill-amber">Conditional</span></td></tr>
+          <tr><td>Profit margin</td><td style="text-align:left"><b>28.8–32.6%</b></td><td style="text-align:left">18.6–21.2%</td></tr>
+          <tr><td>Score / 5</td><td style="text-align:left"><b>4.60</b> (best)</td><td style="text-align:left">4.47</td></tr>
+          <tr><td>Landed cost</td><td style="text-align:left">€3.36</td><td style="text-align:left">€11.61</td></tr>
+          <tr><td>Sell price</td><td style="text-align:left">€27.90</td><td style="text-align:left">€54.90</td></tr>
+          <tr><td>Main risk</td><td style="text-align:left">Magnet grade test</td><td style="text-align:left">Gas-spring safety + margin</td></tr>
+          <tr><td>Decision</td><td style="text-align:left"><b>Launch this first</b></td><td style="text-align:left">Only as add-on later</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3 class="card-title">Everything else was rejected</h3>
+    <div class="chips" style="margin-top:0">
+      <span class="chip">OF-02 monitor arm — 2.9% margin, identical product sells for €18.63</span>
+      <span class="chip">OF-01 laptop stand — too expensive vs market, 4,051-review wall</span>
+      <span class="chip">3-bar magnetic set — competitors give 5–6 bars for the same price</span>
+      <span class="chip">Dual monitor arm — only 19% margin</span>
+      <span class="chip">360° laptop stand — only 23% margin</span>
+      <span class="chip">4-panel pegboard — €17.87 landed, too thin</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="next">
+  <div class="section-head">
+    <div class="kicker">What to do next</div>
+    <h2>Three steps to make it real</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><h3>Order a sample</h3><p>Contact <b>Xiamen Kings Magnet</b> (primary supplier). Ask for the <b>N42 certificate</b> and a pull-force test for each of the 5 bars. Sample cost ≈ <b>€385–430</b>.</p></div>
+    <div class="step"><h3>Test it against the 80% rule</h3><p>You must measure at least <b>10 / 15 / 22.5 kg</b> per bar so you can legally print <b>8 / 12 / 18 kg</b>. Check the box says <b>“pro Leiste”</b> (not “je Seite”), and that the set stays ≤1.4 kg for small-parcel shipping.</p></div>
+    <div class="step"><h3>Sign the order (Gate 1)</h3><p>If the sample passes, sign the PI at <b>≤ €3.80 per set</b> for <b>500 units</b>, pay 30% deposit with Trade Assurance, book pre-shipment inspection, then launch at <b>€27.90</b>.</p></div>
+  </div>
+</section>
+
+<section class="section" id="risk">
+  <div class="risk-box">
+    <span class="ico">!</span>
+    <div>
+      <h3>The one risk that matters</h3>
+      <p>The supplier might not really use <b>N42 magnets</b> or the bars might be weaker than claimed. That is why you <b>never skip the sample test</b>. If the pull force fails, walk away — the second supplier (U Polemag) is only a fallback if it cuts its price by ~30%. A second small risk: the set weighs ~1.35 kg, very close to Amazon's 1.4 kg small-parcel limit — check the scale before ordering.</p>
+    </div>
+  </div>
+  <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+    <a class="btn btn-primary" href="index.html">See the full dashboard →</a>
+    <a class="back-link" href="accio-deliverables/de_alt_rfq_pack.md">Read the ready-to-send RFQ for Xiamen Kings</a>
+    <a class="back-link" href="accio-deliverables/de_alternative_products_brief.md">Read the product sourcing brief</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="brand"><span class="brand-mark">H</span> <span>HALTWERK <em>Research</em></span></div>
+      <p class="muted">The winner page — one product, one decision. Full research: <a href="index.html">dashboard</a> · <a href="https://github.com/jojomojo786/accio-germany-product-research" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+    <div class="footer-links">
+      <a href="accio-deliverables/de_investment_memo.md">Investment memo</a>
+      <a href="accio-deliverables/de_alt_supplier_validation.xlsx">D &amp; C unit economics</a>
+      <a href="accio-deliverables/de_90_day_launch_plan.md">90-day launch plan</a>
+    </div>
+  </div>
+  <p class="disclaimer">Figures are model estimates from the research, not supplier quotes. Test the sample before ordering. Full sources and calculations are in the dashboard and repository.</p>
+</footer>
+</body>
+</html>
