@@ -21,7 +21,9 @@ What was done:
 4. **Screenshots** of Accio's outputs and the Amazon.de evidence were saved in `screenshots/` and indexed in the SQLite DB.
 5. Everything (artifacts, screenshots, suppliers, SKUs, verification data, sources, compliance tasks, findings) is catalogued in **`data/germany_research.db`**.
 
-**Bottom line recommendation (from the Accio plan, adjusted by verification):**
+**FINAL INVESTMENT-COMMITTEE RECOMMENDATION (Task 17, after all 18 tasks): CONDITIONAL GO — two SKUs, MOQ only.** Fund **D (5-bar magnetic tool set, 40.3% CM)** and **C (gas-spring arm re-scoped to 34"/10 kg, 32.2% CM)** on **€15,000 equity plus a €10–15k committed-undrawn facility**, overhead capped at €450/month. **Kill OF-02; do not launch OF-01, the 3-bar WS-02, A, B or E.** WS-01 enters at M4–5 on a landed-cost gate; BG-01 is a November order. Treasury is governed by Task 14 (suppliers paid two months before sale; Task 6 double-counts the same €15k; fixed commitments €17,600 exceed the equity cheque before a unit is bought) — Task 6 survives only as a profitability statement. A two-SKU MOQ launch loses €6,275–9,875 in year 1; approve it as validation spend against a €25–30k downside on the full plan, not as a P&L. Five binary GO conditions are in `de_decision_matrix.xlsx` → Cover. **Open conflict [C]:** the €21,380 contribution figure runs advertising at 70% of plan; at full rates the same 4,160 units contribute €13,431 (below fixed-cost base, a €7,900 swing) — re-run before the capital decision. Setup budget should be €11,000, not €8,600.
+
+**Original bottom line recommendation (from the Task 2 Accio plan, adjusted by verification — superseded by the Task 17 recommendation above):**
 
 - **Model:** private-label own brand, FBA on Amazon.de. Reject dropshipping and arbitrage: GPSR makes you the importer/responsible operator anyway, and thin margins cannot absorb 15% referral + FBA + returns.
 - **Launch niche:** **workshop & tool organisation** (WS-01 modular steel pegboard set, WS-02 magnetic tool bars) — light, non-electrical (no CE, no WEEE, no battery law), low return risk, year-round demand. Pegboards are the more credible first SKU because tool bags are dominated by Stanley/Bosch/WORKPRO/AmazonBasics.
@@ -307,6 +309,26 @@ Artifacts: `de_alternative_products.xlsx` (Suppliers: 30 live supplier records a
 
 ---
 
+## 4.6 Alternative product RFQ pack & fully-loaded supplier validation (Task 18)
+
+Artifacts: `de_alt_rfq_pack.md` (4 ready-to-send RFQs: Kings and U Polemag for D; Master Electric and Micron for C; quotes at 500 and 1,000 units; pass/fail reply check) and `de_alt_supplier_validation.xlsx` (Supplier Scoring of 12 suppliers on 8 weighted criteria, Checklist D 16 items / Checklist C 18 items tied to WS02/OF02 IDs, Unit Economics 8 cases + 5 sensitivities, Next Steps & Risks: 12-step plan + 13 risks, Assumptions).
+
+**Fully-loaded margins (include QC inspection, Amazon prep/labelling, payment/FX, packaging registration, storage; referral fee charged on VAT-inclusive price as Amazon does) are lower than Task 13 showed:**
+
+| Product / supplier | 500 units | 1,000 units | Task 13 figure | Read |
+|---|---|---|---|---|
+| D — Xiamen Kings (5-bar magnetic set) | 28.8% | 32.6% | 40.3% | **GO** — still ~22% if goods cost doubles; risk is whether magnets are really N42 |
+| D — Xiamen U Polemag | 13.0% | 17.4% | 26.2% | Quality fallback only if it cuts price ~30% |
+| C — Ningbo Master Electric (34"/10 kg arm) | 18.6% | 21.2% | 32.2% | **Conditional GO** — needs 1,000-unit tier, ~8% price cut, or ship together with D |
+| C — Renqiu Micron | 16.7% | 19.4% | 30.5% | Backup only (listing says 32") |
+
+- **Weight-limit risks:** each D 5-bar set is ~1.35 kg against Amazon's 1.4 kg small-parcel limit; C arm must ship ≤3.9 kg to stay in the standard-parcel fee band. Workbook has a stress row for crossing these limits (+€1.00 placeholder fee until checked in Seller Central).
+- **RFQ asks:** D — written N42 grade + magnet certificate, pull force per side for each of the 5 bars (minimums 10/15/22.5 kg), nickel/REACH statement, housing ≥1.2 mm stainless or 1.0 mm steel, end-cap fixing, box claims capped at 80% of measured pull. C — gas-spring maker/model + datasheet, 10 kg rated at full extension, 34" confirmed, 7-day sag test, 10–90 mm clamp, VESA 75/100, pinch-point covers, German manual.
+- **Suggestions:** buy one N42 bar from Hangzhou SDM as the reference bar for testing other samples; ship D and C together in one sea-freight shipment (saves ~€0.49/unit fixed costs at 500 units).
+- Supplier facts come from Task 13 listings and have not been re-checked; other figures are estimates.
+
+---
+
 ## 5. Unit economics and capital (model estimate)
 
 From `de_unit_economics.xlsx` (live formulas, editable yellow inputs):
@@ -401,6 +423,17 @@ Artifacts: `de_inventory_reorder_plan.xlsx` (sheets: Summary, Forecast, Reorder 
   The €4,300 trough from Task 6 is reproducible only at roughly **€50,000** of capital. The gap is basis, not arithmetic: Task 6 is accrual (VAT-inclusive revenue, goods costed when sold); Task 14 pays goods two months before they sell and books revenue ex-VAT (Assumptions sheet Note 1 reconciles line by line). **This is the single biggest unresolved planning question — the real funding requirement is likely €35k–50k, not €15k, unless initial orders are cut to MOQ-level and growth is slowed.** Task 6's €15k conclusion should not be relied on without reconciling this.
 - **Stress:** a 2-month ramp slip → 3,865 sold, 295 unmet, trough −€20,537; 4-month slip → 2,934 sold, 1,226 unmet; BG-01's entire season becomes unreachable if timing slips.
 - **Decisions flagged:** trim BG-01's second order from 286 to ~230 (removes 56 units that would sit Jan–Dec); year-end stock is deliberately heavy at 1,106 units / €11,692 to bridge Jan–Mar when no PO can be placed after month 10.
+
+### 5.5 Investment-committee decision memo & decision matrix (Task 17)
+
+Artifacts: `de_investment_memo.md` and `de_decision_matrix.xlsx` (sheets: Cover with five binary GO conditions; Options comparison — four funding structures, six weighted criteria, A scores 4.00 vs C 3.35 / D 2.90 / B 2.15; Capital scenarios — both models side by side, trough reconciliation, EBITDA arithmetic, setup budget, four [C] rows, M6 gates; Portfolio scorecard — 10 SKUs on both landed-cost bases; Risk register — top 10 + three carried risks with owner/trigger/residual; Milestones — 90-day, 12-month, kill criteria, liquidation floors).
+
+- **Recommendation: CONDITIONAL GO — two SKUs, MOQ only:** fund D (5-bar magnetic tool set) and C (gas-spring arm 34"/10 kg) on **€15,000 equity + €10–15k committed-undrawn facility**, overhead capped at **€450/month**. Kill OF-02; do not launch OF-01, 3-bar WS-02, A, B or E. WS-01 enters at M4–5 on a landed-cost gate; BG-01 is a November order.
+- **Capital conflict resolved in favour of Task 14 for treasury:** suppliers are paid two months before sale; Task 6 double-counts the same €15,000 (charging setup through EBITDA while counting it as available capital); Task 14's €17,600 fixed commitments exceed the entire equity cheque before a unit is bought. Task 6 survives only as a profitability statement.
+- **Fourth conflict [C]:** the published €21,380 contribution runs the advertising curve at 70% of plan; at full rates the same 4,160 units contribute **€13,431** — below the fixed-cost base. A €7,900 swing, the difference between +€3,800 and −€4,200 EBITDA; re-run before the capital decision.
+- **Setup under-provisioned:** models carry €8,600 but the mid case is €9,970; **recommended €11,000**.
+- **Honest framing:** a two-SKU MOQ launch loses **€6,275–9,875 in year 1**; approve as validation spend against a €25–30k downside on the full plan, not as a P&L.
+- Figures labelled [E] estimate, [M] measured, [C] unresolved conflict; workbook holds static values and reads correctly anywhere.
 
 ---
 
